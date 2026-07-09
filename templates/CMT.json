@@ -1,0 +1,80 @@
+{
+  "customer": "CMT",
+  "mode": "anchors",
+  "number_mode": "fixed2",
+  "name_below": false,
+  "data_top_frac": 0.38098,
+  "bottom_frac": 0.60487,
+  "columns": {
+    "item": [
+      0.07518,
+      0.10753
+    ],
+    "code": [
+      0.13798,
+      0.20745
+    ],
+    "desc": [
+      0.27977,
+      0.51862
+    ],
+    "qty": [
+      0.69182,
+      0.74796
+    ],
+    "price": [
+      0.79649,
+      0.85073
+    ],
+    "amount": [
+      0.91449,
+      0.99443
+    ]
+  },
+  "boxes": {
+    "item": [
+      0.07518,
+      0.38533,
+      0.10753,
+      0.60119
+    ],
+    "code": [
+      0.13798,
+      0.38533,
+      0.20745,
+      0.60187
+    ],
+    "desc": [
+      0.27977,
+      0.386,
+      0.51862,
+      0.5985
+    ],
+    "qty": [
+      0.69182,
+      0.38533,
+      0.74796,
+      0.59581
+    ],
+    "price": [
+      0.79649,
+      0.38466,
+      0.85073,
+      0.59581
+    ],
+    "amount": [
+      0.91449,
+      0.38398,
+      0.99443,
+      0.60052
+    ]
+  },
+  "ocr_filter_profile": "auto",
+  "ocr_remove_colored_lines": true,
+  "ocr_show_filtered_preview": false,
+  "trained_at": "2026-07-06T17:15:45",
+  "trained_from_pdf": "C:/Users/Admin/Desktop/testdata/PO CMT/PO69110614.pdf",
+  "trained_snapshot": "",
+  "trained_filter_snapshot": "",
+  "ocr_hint": "ระบบไม่บันทึกรูปสอนตำแหน่งลงเครื่องแล้ว ให้กดดูภาพที่ครอบในหน้าสอนตำแหน่งแทน"
+}

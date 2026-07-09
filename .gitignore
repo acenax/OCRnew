@@ -1,0 +1,60 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.venv_paddle/
+.venv_paddle27/
+
+# Build / release
+build/
+dist/
+*.spec.bak
+
+# Runtime DB / config / logs
+*.db
+*.sqlite
+*.sqlite3
+settings.json
+startup_trace.log
+startup_error.log
+*.log
+logs/
+
+# OCR runtime / cache / debug
+.ocr_cache/
+ocr_cache/
+.ocr_debug/
+debug_ocr/
+mapping_memory.json
+.queue_deleted.json
+ocr_queue_status.json
+audit_log.json
+queue_status.json
+
+# Paddle / model cache
+.paddlex/
+.paddleocr/
+.paddle/
+
+# Local backup / runtime folders
+bk/
+_REMOVED_FROM_OCR/
+_DELETED_CUSTOMERS/
+_patch_backup*/
+templates/_teaching_snapshots/
+
+# Patch / dev files
+apply_*.py
+*_patch*.zip
+test_paddle_ocr.py
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
